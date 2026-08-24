@@ -11,6 +11,9 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { CyberNav } from "@/components/cyber/nav";
+import { CyberFooter } from "@/components/cyber/footer";
+
 
 function NotFoundComponent() {
   return (
